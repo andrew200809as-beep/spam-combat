@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#090914">
+  <title>SPAM COMBAT</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="brand"><span class="brand-mark">S</span><div><b>SPAM COMBAT</b><small>CLICK • UPGRADE • DOMINATE</small></div></div>
+      <div class="level" id="level">LVL 1</div>
+    </header>
+
+    <section class="balance-panel">
+      <div class="muted">ТВОЙ БАЛАНС</div>
+      <div class="balance"><span class="coin">◆</span><span id="balance">0</span></div>
+      <div class="muted">SPAM COINS</div>
+    </section>
+
+    <section class="tap-area">
+      <div class="energy-line"><span>⚡ ЭНЕРГИЯ</span><b id="energy">0 / 0</b></div>
+      <div class="energy-track"><div id="energyFill"></div></div>
+      <button class="coin-button" id="tapButton" aria-label="Нажать и получить монеты">
+        <span class="coin-ring"></span><span class="coin-core"><span class="coin-symbol">S</span><small>SPAM</small></span>
+      </button>
+      <div class="tap-hint">НАЖИМАЙ, ЧТОБЫ ЗАРАБАТЫВАТЬ</div>
+      <div class="power">+<b id="power">1</b> за нажатие</div>
+      <div id="notice" class="notice"></div>
+    </section>
+
+    <nav class="tabs">
+      <button class="tab active" data-page="game">ИГРА</button>
+      <button class="tab" data-page="upgrade">АПГРЕЙДЫ</button>
+      <button class="tab" data-page="profile">ПРОФИЛЬ</button>
+    </nav>
+
+    <section id="gamePage" class="page active">
+      <div class="section-title">ТВОЯ ЦЕЛЬ</div>
+      <div class="info-card"><div><b>Набирай SPAM COINS</b><p>Тапай по эмблеме и улучшай свои показатели.</p></div><span class="card-icon">⚔</span></div>
+      <div class="section-title">ЕЖЕДНЕВНАЯ НАГРАДА</div>
+      <div class="info-card daily"><div><b>Бонус дня</b><p>Забирай 100 SPAM COINS один раз в сутки.</p></div><button id="dailyButton" class="small-btn">ЗАБРАТЬ</button></div>
+    </section>
+
+    <section id="upgradePage" class="page">
+      <div class="section-title">УЛУЧШЕНИЯ</div>
+      <div class="upgrade-card"><div class="upgrade-icon">⚡</div><div class="upgrade-copy"><b>СИЛА ТАПА</b><p>Больше монет за каждое нажатие</p><small>Уровень: <span id="tapLevel">1</span></small></div><button id="tapUpgrade" class="buy-btn">Купить<br><b id="tapCost">50</b> ◆</button></div>
+      <div class="upgrade-card"><div class="upgrade-icon">🔋</div><div class="upgrade-copy"><b>ЁМКОСТЬ ЭНЕРГИИ</b><p>Увеличивает запас энергии</p><small>Уровень: <span id="energyLevel">1</span></small></div><button id="energyUpgrade" class="buy-btn">Купить<br><b id="energyCost">100</b> ◆</button></div>
+      <div class="upgrade-card"><div class="upgrade-icon">♻</div><div class="upgrade-copy"><b>ВОССТАНОВЛЕНИЕ</b><p>Энергия восстанавливается быстрее</p><small>Уровень: <span id="regenLevel">1</span></small></div><button id="regenUpgrade" class="buy-btn">Купить<br><b id="regenCost">150</b> ◆</button></div>
+    </section>
+
+    <section id="profilePage" class="page">
+      <div class="section-title">ПРОФИЛЬ ИГРОКА</div>
+      <div class="profile-card"><div class="avatar" id="avatar">S</div><div><b id="playerName">Игрок SPAM</b><p id="playerId">Демо-режим</p></div></div>
+      <div class="stats"><div><small>БАЛАНС</small><b id="statBalance">0</b></div><div><small>УРОВЕНЬ</small><b id="statLevel">1</b></div><div><small>СИЛА ТАПА</small><b id="statPower">1</b></div></div>
+      <p class="footnote">Монеты SPAM COMBAT — игровые очки. Они не являются деньгами или криптовалютой и не имеют денежной стоимости.</p>
+    </section>
+    <footer>SPAM COMBAT <span>•</span> BETA</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
